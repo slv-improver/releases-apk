@@ -1,9 +1,9 @@
 {
-  "build": 98,
-  "version": "1.0.98",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-98/hifz-web-98.zip",
-  "sha256": "5aac1b39e5a564cdecd7d942296a9ccaaabd46b8ac6a2bfdb343e6d34e9c192e",
+  "build": 99,
+  "version": "1.0.99",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-99/hifz-web-99.zip",
+  "sha256": "226969936b8ce45e3ec865cd43741e4a3ea15304629d1be5163ad25086adb93b",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Vibration au saut (Réglages, désactivée par défaut) avec bouton d'affichage bloqué 700 ms ; aides des réglages derrière un « ? ».",
-  "date": "2026-11-28T22:37:13Z"
+  "notes": "Réglages › Version : lien de téléchargement quand une nouvelle appli Android (APK) est disponible.",
+  "date": "2026-11-28T23:05:45Z"
 }
