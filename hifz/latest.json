@@ -1,9 +1,9 @@
 {
-  "build": 99,
-  "version": "1.0.99",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-99/hifz-web-99.zip",
-  "sha256": "226969936b8ce45e3ec865cd43741e4a3ea15304629d1be5163ad25086adb93b",
+  "build": 100,
+  "version": "1.0.100",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-100/hifz-web-100.zip",
+  "sha256": "2b35498f0b0651d24c8253f76d98b327df650d22f355173c7bac065f75aa3ae6",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Réglages › Version : lien de téléchargement quand une nouvelle appli Android (APK) est disponible.",
-  "date": "2026-11-28T23:05:45Z"
+  "notes": "Données en fichier compact (plages de versets) ; groupes de mutashābihāt (blocs de mots, pointillé violet) ; écran allumé seulement sur le moṣḥaf ; flèche Passer ; trait continu Warsh ; recalcul au changement de jour.",
+  "date": "2026-12-01T07:13:15Z"
 }
