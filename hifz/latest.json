@@ -1,9 +1,9 @@
 {
-  "build": 101,
-  "version": "1.0.101",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-101/hifz-web-101.zip",
-  "sha256": "86b239bfad183de1232354ecfb0208b00da43c4fd44cc1f09909643e581536b6",
+  "build": 102,
+  "version": "1.0.102",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-102/hifz-web-102.zip",
+  "sha256": "ba5bab8a69d2a861af7427af574ca0d652f6276f4d467a8562c6ef08f42c73ad",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Comparer : emplacement le plus serré, plusieurs occurrences d'un même verset, versets déjà dans le groupe plus reproposés.",
-  "date": "2026-12-01T08:01:26Z"
+  "notes": "Anciens marquages de mutashābihāt convertis en groupes ; Comparer : mots ensemble en premier.",
+  "date": "2026-12-01T09:29:05Z"
 }
