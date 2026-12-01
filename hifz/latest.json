@@ -1,9 +1,9 @@
 {
-  "build": 102,
-  "version": "1.0.102",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-102/hifz-web-102.zip",
-  "sha256": "ba5bab8a69d2a861af7427af574ca0d652f6276f4d467a8562c6ef08f42c73ad",
+  "build": 103,
+  "version": "1.0.103",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-103/hifz-web-103.zip",
+  "sha256": "20e4fa6db63464ddfb34072c562ebf6650cfd22932fbac5f130c2a99d57ead49",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Anciens marquages de mutashābihāt convertis en groupes ; Comparer : mots ensemble en premier.",
-  "date": "2026-12-01T09:29:05Z"
+  "notes": "Groupes : ordre ↑↓ et passage principal, variantes en colonne, comparaison plus souple (sukūn et madda finaux, pronom) ; recherche (accueil, moṣḥaf, Comparer) ; tiroirs de l'accueil cliquables.",
+  "date": "2026-12-01T16:41:03Z"
 }
