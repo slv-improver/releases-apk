@@ -1,9 +1,9 @@
 {
-  "build": 104,
-  "version": "1.0.104",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-104/hifz-web-104.zip",
-  "sha256": "60e9ecd935fb3b547f14f1740eaf6f914ce28b3aedca1386e5144f16f631b2f7",
+  "build": 105,
+  "version": "1.0.105",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-105/hifz-web-105.zip",
+  "sha256": "51833f7c2bcb48cb49836a030b22d923b60afadb49a300e851ce77738cebb0a8",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Groupes de mutashābihāt : historique propre (une ligne par passage), nettoyage automatique ; comptage des récitations non synchronisées corrigé.",
-  "date": "2026-12-01T18:13:08Z"
+  "notes": "Confusions de riwāya en rasm avec contexte et détail ; groupe et Comparer réunis en un seul écran (recherche, brouillon Enregistrer / Quitter, passages semblables sur demande).",
+  "date": "2026-12-02T17:42:00Z"
 }
