@@ -1,9 +1,9 @@
 {
-  "build": 106,
-  "version": "1.0.106",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-106/hifz-web-106.zip",
-  "sha256": "3c45c01f09321435f0699373c7d21cda3a7ac28ad8d591b23d232b6ed4cccc44",
+  "build": 107,
+  "version": "1.0.107",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-107/hifz-web-107.zip",
+  "sha256": "ed74a4e1d09b4477cd6993b29a96aaeb0ae20cc288235ac44a8019ae6ed7cc58",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Recherche : 10 mots de contexte, hamza plus souple, retour à la recherche ; double page en paysage plus grande ; anneaux : bande sur 15 pages, seuls les mots fautifs colorés ; légendes allégées.",
-  "date": "2026-12-04T09:45:07Z"
+  "notes": "Passages du jour : passages consécutifs réunis, fiche d'un passage (voisins, début et fin, mots dus) ; même fiche depuis la grille des 60 ḥizb.",
+  "date": "2026-12-04T11:53:23Z"
 }
