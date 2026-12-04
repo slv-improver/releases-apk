@@ -1,9 +1,9 @@
 {
-  "build": 105,
-  "version": "1.0.105",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-105/hifz-web-105.zip",
-  "sha256": "51833f7c2bcb48cb49836a030b22d923b60afadb49a300e851ce77738cebb0a8",
+  "build": 106,
+  "version": "1.0.106",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-106/hifz-web-106.zip",
+  "sha256": "3c45c01f09321435f0699373c7d21cda3a7ac28ad8d591b23d232b6ed4cccc44",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Confusions de riwāya en rasm avec contexte et détail ; groupe et Comparer réunis en un seul écran (recherche, brouillon Enregistrer / Quitter, passages semblables sur demande).",
-  "date": "2026-12-02T17:42:00Z"
+  "notes": "Recherche : 10 mots de contexte, hamza plus souple, retour à la recherche ; double page en paysage plus grande ; anneaux : bande sur 15 pages, seuls les mots fautifs colorés ; légendes allégées.",
+  "date": "2026-12-04T09:45:07Z"
 }
