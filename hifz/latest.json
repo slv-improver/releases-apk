@@ -1,9 +1,9 @@
 {
-  "build": 107,
-  "version": "1.0.107",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-107/hifz-web-107.zip",
-  "sha256": "ed74a4e1d09b4477cd6993b29a96aaeb0ae20cc288235ac44a8019ae6ed7cc58",
+  "build": 108,
+  "version": "1.0.108",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-108/hifz-web-108.zip",
+  "sha256": "aa4fc7a5ed08dd6393bf333352b06c7ad393d5f831dcdf7c65e24f11c196e03c",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Passages du jour : passages consécutifs réunis, fiche d'un passage (voisins, début et fin, mots dus) ; même fiche depuis la grille des 60 ḥizb.",
-  "date": "2026-12-04T11:53:23Z"
+  "notes": "Mémoriser : programme de sourates (rythme facultatif, objectif du jour, tri). Écriture du moṣḥaf partout ; iqlāb = tanwīn dans les groupes ; trait de la suite continu en séance.",
+  "date": "2026-12-05T23:04:12Z"
 }
