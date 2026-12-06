@@ -1,9 +1,9 @@
 {
-  "build": 109,
-  "version": "1.0.109",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-109/hifz-web-109.zip",
-  "sha256": "6b7286c823a6580eecafdc750d9c2a211cfd9a9f747e73a8f63accc7cbcfbc0a",
+  "build": 110,
+  "version": "1.0.110",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-110/hifz-web-110.zip",
+  "sha256": "6ed3a19c82cf8dac5a70c3d69082cc8f543f50069ce1e7c811655880e0ea850a",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Séance : « Révéler phrase » dans un extrait ciblé coupe aux vraies fins de phrase et de verset.",
-  "date": "2026-12-06T07:28:49Z"
+  "notes": "Programme : compte du jour mis à jour après chaque validation. Boutons du bas à la même hauteur ; flèche « revenir à la page » retournée.",
+  "date": "2026-12-06T08:41:40Z"
 }
