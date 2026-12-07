@@ -1,9 +1,9 @@
 {
-  "build": 110,
-  "version": "1.0.110",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-110/hifz-web-110.zip",
-  "sha256": "6ed3a19c82cf8dac5a70c3d69082cc8f543f50069ce1e7c811655880e0ea850a",
+  "build": 111,
+  "version": "1.0.111",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-111/hifz-web-111.zip",
+  "sha256": "f4057abb01c9723650ae646cbbe6c2e2f108b58ca092c54fdc3336b618295ee4",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Programme : compte du jour mis à jour après chaque validation. Boutons du bas à la même hauteur ; flèche « revenir à la page » retournée.",
-  "date": "2026-12-06T08:41:40Z"
+  "notes": "Programme : flèche › pour choisir des passages d'une sourate. Révision programmée dans Stats › Révision. Anneaux : fragile en vert très clair. Ancien écran Comparer retiré ; anciens formats d'export plus lus.",
+  "date": "2026-12-07T21:46:01Z"
 }
