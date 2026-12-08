@@ -1,9 +1,9 @@
 {
-  "build": 111,
-  "version": "1.0.111",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-111/hifz-web-111.zip",
-  "sha256": "f4057abb01c9723650ae646cbbe6c2e2f108b58ca092c54fdc3336b618295ee4",
+  "build": 112,
+  "version": "1.0.112",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-112/hifz-web-112.zip",
+  "sha256": "2d66dda2cf9c06cc481f559c9f841ad120596a87b1ab13264016dd2c75b34101",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Programme : flèche › pour choisir des passages d'une sourate. Révision programmée dans Stats › Révision. Anneaux : fragile en vert très clair. Ancien écran Comparer retiré ; anciens formats d'export plus lus.",
-  "date": "2026-12-07T21:46:01Z"
+  "notes": "Import : les exports actuels (avec repères) sont de nouveau acceptés. Accueil : part du mémorisé sous les couleurs d'erreur. Stats › Erreurs : graphe erreurs / mots récités et carte des versets en erreur.",
+  "date": "2026-12-08T11:43:34Z"
 }
