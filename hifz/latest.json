@@ -1,9 +1,9 @@
 {
-  "build": 112,
-  "version": "1.0.112",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-112/hifz-web-112.zip",
-  "sha256": "2d66dda2cf9c06cc481f559c9f841ad120596a87b1ab13264016dd2c75b34101",
+  "build": 113,
+  "version": "1.0.113",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-113/hifz-web-113.zip",
+  "sha256": "c136aa5135058373db55bcfd7029448af39f5048da33d5252a3d13fc8db4517d",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Import : les exports actuels (avec repères) sont de nouveau acceptés. Accueil : part du mémorisé sous les couleurs d'erreur. Stats › Erreurs : graphe erreurs / mots récités et carte des versets en erreur.",
-  "date": "2026-12-08T11:43:34Z"
+  "notes": "Stats › Erreurs : échelle fixe 1 juz' récité = 10 erreurs (graduations juz'/ḥizb), case « erreurs par juz' », mots récités par jour, jours sans révision, chiffres exacts du jour touché.",
+  "date": "2026-12-08T16:34:19Z"
 }
