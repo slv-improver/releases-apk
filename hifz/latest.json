@@ -1,9 +1,9 @@
 {
-  "build": 113,
-  "version": "1.0.113",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-113/hifz-web-113.zip",
-  "sha256": "c136aa5135058373db55bcfd7029448af39f5048da33d5252a3d13fc8db4517d",
+  "build": 114,
+  "version": "1.0.114",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-114/hifz-web-114.zip",
+  "sha256": "8929d1a651a7e5725f120abcfdfa834bf118e8055bbaebc729754891247b650f",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Stats › Erreurs : échelle fixe 1 juz' récité = 10 erreurs (graduations juz'/ḥizb), case « erreurs par juz' », mots récités par jour, jours sans révision, chiffres exacts du jour touché.",
-  "date": "2026-12-08T16:34:19Z"
+  "notes": "Stats › Erreurs : périodes 90 j, 6 mois, 1 an, 3 ans (barres par semaine ou par mois), six onglets de même largeur.",
+  "date": "2026-12-08T17:22:24Z"
 }
