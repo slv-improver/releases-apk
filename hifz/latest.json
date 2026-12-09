@@ -1,9 +1,9 @@
 {
-  "build": 116,
-  "version": "1.0.116",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-116/hifz-web-116.zip",
-  "sha256": "d2abe0e500b564edad8ee56a36f44df21f844da8e468bc7e1c6d2b73d5348273",
+  "build": 117,
+  "version": "1.0.117",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-117/hifz-web-117.zip",
+  "sha256": "1e083e833aa5ad6db7c0adfc5f9c1ef2cdc13958c5818bc0b251da7c1383614a",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Séance : une sourate due s'enchaîne avec le début dû de la suivante (le trait de la suite dit vrai). APK admin renommée « Ḥifẓ Qirāʾāt » (au prochain APK).",
-  "date": "2026-12-09T22:28:27Z"
+  "notes": "Doute sur un mot déjà coloré : compte comme la récitation du jour (le mot sort de « Erreurs à renforcer »), sans faire avancer son compte.",
+  "date": "2026-12-09T22:55:55Z"
 }
