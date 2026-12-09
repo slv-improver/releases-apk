@@ -1,9 +1,9 @@
 {
-  "build": 115,
-  "version": "1.0.115",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-115/hifz-web-115.zip",
-  "sha256": "26f1f2b1fcbc18fcfd6c02e8525a777ca0028fdd367aafd7ed2a5513e5e3cda3",
+  "build": 116,
+  "version": "1.0.116",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-116/hifz-web-116.zip",
+  "sha256": "d2abe0e500b564edad8ee56a36f44df21f844da8e468bc7e1c6d2b73d5348273",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Stats › Révision : graphe en premier, six périodes, jours/semaines/mois productifs, cases retournables. Stats › Erreurs : erreurs sur tout l'historique, cases par semaine ou par mois. Profils : Renforcé sort de la révision quotidienne sur 20, plafonds par défaut 10/15/20 j, détail sous le « ? ».",
-  "date": "2026-12-09T21:15:11Z"
+  "notes": "Séance : une sourate due s'enchaîne avec le début dû de la suivante (le trait de la suite dit vrai). APK admin renommée « Ḥifẓ Qirāʾāt » (au prochain APK).",
+  "date": "2026-12-09T22:28:27Z"
 }
