@@ -1,9 +1,9 @@
 {
-  "build": 114,
-  "version": "1.0.114",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-114/hifz-web-114.zip",
-  "sha256": "8929d1a651a7e5725f120abcfdfa834bf118e8055bbaebc729754891247b650f",
+  "build": 115,
+  "version": "1.0.115",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-115/hifz-web-115.zip",
+  "sha256": "26f1f2b1fcbc18fcfd6c02e8525a777ca0028fdd367aafd7ed2a5513e5e3cda3",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Stats › Erreurs : périodes 90 j, 6 mois, 1 an, 3 ans (barres par semaine ou par mois), six onglets de même largeur.",
-  "date": "2026-12-08T17:22:24Z"
+  "notes": "Stats › Révision : graphe en premier, six périodes, jours/semaines/mois productifs, cases retournables. Stats › Erreurs : erreurs sur tout l'historique, cases par semaine ou par mois. Profils : Renforcé sort de la révision quotidienne sur 20, plafonds par défaut 10/15/20 j, détail sous le « ? ».",
+  "date": "2026-12-09T21:15:11Z"
 }
