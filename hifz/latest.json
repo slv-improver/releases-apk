@@ -1,9 +1,9 @@
 {
-  "build": 118,
-  "version": "1.0.118",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-118/hifz-web-118.zip",
-  "sha256": "40a72c1ff91772e65c97e1b2b40c4aecba460e2299cd07aa2959ed341bd213c5",
+  "build": 119,
+  "version": "1.0.119",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-119/hifz-web-119.zip",
+  "sha256": "3a9f2a7c5eb59dd8f4e7425a60aa9ee5abf669ed8b31bb71d4c73d20238730b8",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Confusions de riwāya : un mot ne sort de la liste qu'à la main (✕). Carte du Coran : seuls les mots rouges et orange comptent comme erreurs.",
-  "date": "2026-12-10T08:29:51Z"
+  "notes": "Stats : période 10 j au lieu de 7, légende et onglets sous le graphe. Carte du Coran : « à revoir » compté et à sa couleur. Séance : flèche « Passer » tout à gauche.",
+  "date": "2026-12-10T15:13:44Z"
 }
