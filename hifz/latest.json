@@ -1,9 +1,9 @@
 {
-  "build": 117,
-  "version": "1.0.117",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-117/hifz-web-117.zip",
-  "sha256": "1e083e833aa5ad6db7c0adfc5f9c1ef2cdc13958c5818bc0b251da7c1383614a",
+  "build": 118,
+  "version": "1.0.118",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-118/hifz-web-118.zip",
+  "sha256": "40a72c1ff91772e65c97e1b2b40c4aecba460e2299cd07aa2959ed341bd213c5",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Doute sur un mot déjà coloré : compte comme la récitation du jour (le mot sort de « Erreurs à renforcer »), sans faire avancer son compte.",
-  "date": "2026-12-09T22:55:55Z"
+  "notes": "Confusions de riwāya : un mot ne sort de la liste qu'à la main (✕). Carte du Coran : seuls les mots rouges et orange comptent comme erreurs.",
+  "date": "2026-12-10T08:29:51Z"
 }
