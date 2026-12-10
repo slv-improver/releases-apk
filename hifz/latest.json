@@ -1,9 +1,9 @@
 {
-  "build": 122,
-  "version": "1.0.122",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-122/hifz-web-122.zip",
-  "sha256": "90ee99fc55656d89bdceb6408cb61c2b6938604faa9528800dd236704bc93449",
+  "build": 123,
+  "version": "1.0.123",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-123/hifz-web-123.zip",
+  "sha256": "3db771d145e1aa89f0202bc238ce8de5f80fbf7447b1cb88c267ed7e060836d4",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Suivi vocal : toute la suite reconnue se dévoile (les petits mots comme في ne restent plus cachés). Micro dans l’en-tête, entre la sourate et le juz’. Numéro de page en bas, au milieu, sur le trait. Sourate et juz’ plus grands.",
-  "date": "2026-12-10T21:46:24Z"
+  "notes": "Suivi vocal : micro allumé, un passage entièrement dévoilé est validé tout de suite et le suivi passe au passage suivant.",
+  "date": "2026-12-10T21:58:53Z"
 }
