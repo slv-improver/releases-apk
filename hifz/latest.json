@@ -1,9 +1,9 @@
 {
-  "build": 120,
-  "version": "1.0.120",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-120/hifz-web-120.zip",
-  "sha256": "6153c9fa1b445434262b8aa52d071fe729cf3ca031e0c12921ef5e723d34f19c",
-  "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Révision libre : seulement des versets appris, avec « Mémoriser la suite » quand elle bute sur un verset pas appris. Stats : retour à 7 jours.",
-  "date": "2026-12-10T19:24:33Z"
+  "build": 121,
+  "version": "1.0.121",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-121/hifz-web-121.zip",
+  "sha256": "0facb29b1005b8965f80766c8e89ada2a71ab4672e198a57a474ee810605fc60",
+  "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
+  "notes": "Nouvelle APK avec permission micro. Séance : suivi vocal (bouton micro en bas à droite) — les mots se dévoilent au fur et à mesure qu’on les récite, en Ḥafṣ comme en Warš. Premier usage : environ 35 Mo à télécharger.",
+  "date": "2026-12-10T21:02:17Z"
 }
