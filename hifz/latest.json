@@ -1,9 +1,9 @@
 {
-  "build": 119,
-  "version": "1.0.119",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-119/hifz-web-119.zip",
-  "sha256": "3a9f2a7c5eb59dd8f4e7425a60aa9ee5abf669ed8b31bb71d4c73d20238730b8",
+  "build": 120,
+  "version": "1.0.120",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-120/hifz-web-120.zip",
+  "sha256": "6153c9fa1b445434262b8aa52d071fe729cf3ca031e0c12921ef5e723d34f19c",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-98/Hifz-al-Quran-98.apk",
-  "notes": "Stats : période 10 j au lieu de 7, légende et onglets sous le graphe. Carte du Coran : « à revoir » compté et à sa couleur. Séance : flèche « Passer » tout à gauche.",
-  "date": "2026-12-10T15:13:44Z"
+  "notes": "Révision libre : seulement des versets appris, avec « Mémoriser la suite » quand elle bute sur un verset pas appris. Stats : retour à 7 jours.",
+  "date": "2026-12-10T19:24:33Z"
 }
