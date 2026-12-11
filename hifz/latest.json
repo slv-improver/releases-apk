@@ -1,9 +1,9 @@
 {
-  "build": 123,
-  "version": "1.0.123",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-123/hifz-web-123.zip",
-  "sha256": "3db771d145e1aa89f0202bc238ce8de5f80fbf7447b1cb88c267ed7e060836d4",
+  "build": 124,
+  "version": "1.0.124",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-124/hifz-web-124.zip",
+  "sha256": "2ffbf05c131292496df35dc87050f09e97d90d59dce387a5774e7d43a0766061",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Suivi vocal : micro allumé, un passage entièrement dévoilé est validé tout de suite et le suivi passe au passage suivant.",
-  "date": "2026-12-10T21:58:53Z"
+  "notes": "Suivi vocal strict : un mot ne se dévoile que si ceux d’avant le sont, et seulement une fois le mot suivant entendu (fausses reconnaissances évitées). Confusions de riwāya : la liste garde sa place après ✕ et aux retours ; retour du moṣḥaf vers la liste.",
+  "date": "2026-12-11T13:46:03Z"
 }
