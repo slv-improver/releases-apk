@@ -1,9 +1,9 @@
 {
-  "build": 125,
-  "version": "1.0.125",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-125/hifz-web-125.zip",
-  "sha256": "6651357fffbafc8d4cd6fb65c22285273449c4e09b9a8395528433c151222156",
+  "build": 126,
+  "version": "1.0.126",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-126/hifz-web-126.zip",
+  "sha256": "272381c4f7334b586e29b7a0e2aa98de8b8562f011a27f762e80e5540002624d",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Suivi vocal mixte : mot sûr dévoilé tout de suite, mot douteux après le mot suivant. En séance, sous le mot touché : passage, palier, dernière échéance. Fiche d’un passage (grille des 60 ḥizb) : « − » / « + » sur le palier, jusqu’au palier mérité.",
-  "date": "2026-12-12T10:37:49Z"
+  "notes": "Suivi vocal corrigé : un mot ne se dévoile plus avant d’avoir été dit (le mode mixte montrait parfois le mot à venir). Mot dévoilé quand le mot suivant est entendu, + 0,3 s ; dernier mot d’un verset après 1,2 s.",
+  "date": "2026-12-12T13:44:23Z"
 }
