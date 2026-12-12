@@ -1,9 +1,9 @@
 {
-  "build": 124,
-  "version": "1.0.124",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-124/hifz-web-124.zip",
-  "sha256": "2ffbf05c131292496df35dc87050f09e97d90d59dce387a5774e7d43a0766061",
+  "build": 125,
+  "version": "1.0.125",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-125/hifz-web-125.zip",
+  "sha256": "6651357fffbafc8d4cd6fb65c22285273449c4e09b9a8395528433c151222156",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Suivi vocal strict : un mot ne se dévoile que si ceux d’avant le sont, et seulement une fois le mot suivant entendu (fausses reconnaissances évitées). Confusions de riwāya : la liste garde sa place après ✕ et aux retours ; retour du moṣḥaf vers la liste.",
-  "date": "2026-12-11T13:46:03Z"
+  "notes": "Suivi vocal mixte : mot sûr dévoilé tout de suite, mot douteux après le mot suivant. En séance, sous le mot touché : passage, palier, dernière échéance. Fiche d’un passage (grille des 60 ḥizb) : « − » / « + » sur le palier, jusqu’au palier mérité.",
+  "date": "2026-12-12T10:37:49Z"
 }
