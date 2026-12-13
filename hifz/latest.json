@@ -1,9 +1,9 @@
 {
-  "build": 126,
-  "version": "1.0.126",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-126/hifz-web-126.zip",
-  "sha256": "272381c4f7334b586e29b7a0e2aa98de8b8562f011a27f762e80e5540002624d",
+  "build": 127,
+  "version": "1.0.127",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-127/hifz-web-127.zip",
+  "sha256": "903756cd62f37e52bb4c566397e06eb5803d86c4315e1d14fd19bad3b5755f07",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Suivi vocal corrigé : un mot ne se dévoile plus avant d’avoir été dit (le mode mixte montrait parfois le mot à venir). Mot dévoilé quand le mot suivant est entendu, + 0,3 s ; dernier mot d’un verset après 1,2 s.",
-  "date": "2026-12-12T13:44:23Z"
+  "notes": "Stats › Erreurs et Révision : flèches au bord des graphes pour remonter le temps d’une période. Erreurs : « jours sans révision » retiré.",
+  "date": "2026-12-13T01:54:31Z"
 }
