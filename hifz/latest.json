@@ -1,9 +1,9 @@
 {
-  "build": 127,
-  "version": "1.0.127",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-127/hifz-web-127.zip",
-  "sha256": "903756cd62f37e52bb4c566397e06eb5803d86c4315e1d14fd19bad3b5755f07",
+  "build": 128,
+  "version": "1.0.128",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-128/hifz-web-128.zip",
+  "sha256": "4197c65b8c49f24fb80f390060ff7e8eb0bf08dd55fdadf479435ce7fdbc8a63",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Stats › Erreurs et Révision : flèches au bord des graphes pour remonter le temps d’une période. Erreurs : « jours sans révision » retiré.",
-  "date": "2026-12-13T01:54:31Z"
+  "notes": "Stats › Erreurs et Révision : flèches du temps sous le graphe, à côté de la légende ; marges des graphes au plus juste, graphes plus larges.",
+  "date": "2026-12-13T14:10:00Z"
 }
