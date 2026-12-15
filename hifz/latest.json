@@ -1,9 +1,9 @@
 {
-  "build": 129,
-  "version": "1.0.129",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-129/hifz-web-129.zip",
-  "sha256": "511f6f33c152d08fc44d03182dce696811ed39e50ef68027d1ddc957e9546bd2",
+  "build": 130,
+  "version": "1.0.130",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-130/hifz-web-130.zip",
+  "sha256": "b48961c15499c0d9ca05b3870ca88f358a62a7a5c45a2f9002fb16e6d94ce55c",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Stats › Erreurs : pages avec le plus d’erreurs (toucher une page l’ouvre). Accueil : carte Passages en deux zones — passages, ou révision par page (pages des passages dus, puis pages avec le plus d’erreurs).",
-  "date": "2026-12-15T10:59:01Z"
+  "notes": "Carte Passages › Pages : plages de pages à réviser ; flèche vers les pages avec le plus d’erreurs (30 j), avec « Réviser ces pages en premier ».",
+  "date": "2026-12-15T21:17:36Z"
 }
