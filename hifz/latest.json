@@ -1,9 +1,9 @@
 {
-  "build": 130,
-  "version": "1.0.130",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-130/hifz-web-130.zip",
-  "sha256": "b48961c15499c0d9ca05b3870ca88f358a62a7a5c45a2f9002fb16e6d94ce55c",
+  "build": 131,
+  "version": "1.0.131",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-131/hifz-web-131.zip",
+  "sha256": "4c631e1de671f74ae05d5512d39896f27927264f69f91869920d27d6c35a77e4",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Carte Passages › Pages : plages de pages à réviser ; flèche vers les pages avec le plus d’erreurs (30 j), avec « Réviser ces pages en premier ».",
-  "date": "2026-12-15T21:17:36Z"
+  "notes": "Mémorisation : toucher un mot à divergence ouvre ses riwāyāt. Import éditorial : en cas de nom de passage différent, tu choisis lequel garder ; rien n’est écrit avant « Appliquer ».",
+  "date": "2026-12-16T15:28:51Z"
 }
