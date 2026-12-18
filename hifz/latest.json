@@ -1,9 +1,9 @@
 {
-  "build": 132,
-  "version": "1.0.132",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-132/hifz-web-132.zip",
-  "sha256": "d3b8a02145fac63e661c0bed8652c742ad949c5c6d3d3bff4f28857f9a17fe66",
+  "build": 133,
+  "version": "1.0.133",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-133/hifz-web-133.zip",
+  "sha256": "2ad711a4d1b994769588649c2f760e79cdc3b6976fae2562dccf0a5a5e1da169",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Mémorisation : au dernier palier, compte rendu (récitations, erreurs) et confirmation avant de clore — « Non, je continue » n’enregistre rien.",
-  "date": "2026-12-18T07:10:23Z"
+  "notes": "Auto-test « Retrouve » : périmètre au choix (juz’, sourates, appris) ; l’extrait reste unique dans tout le Coran.",
+  "date": "2026-12-18T13:21:40Z"
 }
