@@ -1,9 +1,9 @@
 {
-  "build": 131,
-  "version": "1.0.131",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-131/hifz-web-131.zip",
-  "sha256": "4c631e1de671f74ae05d5512d39896f27927264f69f91869920d27d6c35a77e4",
+  "build": 132,
+  "version": "1.0.132",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-132/hifz-web-132.zip",
+  "sha256": "d3b8a02145fac63e661c0bed8652c742ad949c5c6d3d3bff4f28857f9a17fe66",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Mémorisation : toucher un mot à divergence ouvre ses riwāyāt. Import éditorial : en cas de nom de passage différent, tu choisis lequel garder ; rien n’est écrit avant « Appliquer ».",
-  "date": "2026-12-16T15:28:51Z"
+  "notes": "Mémorisation : au dernier palier, compte rendu (récitations, erreurs) et confirmation avant de clore — « Non, je continue » n’enregistre rien.",
+  "date": "2026-12-18T07:10:23Z"
 }
