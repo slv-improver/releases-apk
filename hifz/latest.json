@@ -1,9 +1,9 @@
 {
-  "build": 134,
-  "version": "1.0.134",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-134/hifz-web-134.zip",
-  "sha256": "ca61fa7f609c3fa1e71544e6fe7739ea2a55e09751f887c207062539927d857f",
+  "build": 135,
+  "version": "1.0.135",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-135/hifz-web-135.zip",
+  "sha256": "be23ad430296898da069eb492e06b9d211d9c16d469eb906cd6182ef2dbf50f2",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Révision quotidienne en tête de séance, ses passages à la suite. La journée de révision commence à 3 h.",
-  "date": "2026-12-22T07:29:34Z"
+  "notes": "Moṣḥaf des erreurs (Stats › Erreurs) : pages vides sauf les mots en erreur, frise et loupe. Passages du jour : mots à réciter et sourates entières.",
+  "date": "2026-12-26T19:48:40Z"
 }
