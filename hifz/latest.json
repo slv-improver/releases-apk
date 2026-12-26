@@ -1,9 +1,9 @@
 {
-  "build": 135,
-  "version": "1.0.135",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-135/hifz-web-135.zip",
-  "sha256": "be23ad430296898da069eb492e06b9d211d9c16d469eb906cd6182ef2dbf50f2",
+  "build": 136,
+  "version": "1.0.136",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-136/hifz-web-136.zip",
+  "sha256": "55498f9f729dedcb26628760241757ddc08028f1a530abbba7dddeeafbf40c54",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Moṣḥaf des erreurs (Stats › Erreurs) : pages vides sauf les mots en erreur, frise et loupe. Passages du jour : mots à réciter et sourates entières.",
-  "date": "2026-12-26T19:48:40Z"
+  "notes": "Moṣḥaf des erreurs : frise surélevée, page calée juste au-dessus (cadre à 3 px).",
+  "date": "2026-12-26T21:04:48Z"
 }
