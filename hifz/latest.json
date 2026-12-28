@@ -1,9 +1,9 @@
 {
-  "build": 139,
-  "version": "1.0.139",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-139/hifz-web-139.zip",
-  "sha256": "48cf62af7dde3ba4c9190a282aeddb4a86dfb0357244df0ff18aaa0358ec2a7d",
+  "build": 140,
+  "version": "1.0.140",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-140/hifz-web-140.zip",
+  "sha256": "a6bc4427f145c68abd86d7f01fd264417b11f4bee8af87d909e64469ec6d810a",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Auto-test « Enchaînements » : quand la même fin de verset existe ailleurs, l’extrait est allongé jusqu’à lever le doute ; les versets semblables s’affichent avec la réponse.",
-  "date": "2026-12-28T13:13:39Z"
+  "notes": "Mémoriser : le départ se choisit sur le moṣḥaf (curseur de 1 à 5 passages, ou toucher le dernier verset). Révision : nom du passage, et sa fiche en touchant une zone pas encore récitée. Révision libre : « Terminer » à droite.",
+  "date": "2026-12-28T16:20:53Z"
 }
