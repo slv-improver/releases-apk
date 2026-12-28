@@ -1,9 +1,9 @@
 {
-  "build": 142,
-  "version": "1.0.142",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-142/hifz-web-142.zip",
-  "sha256": "5359f0942600bc7232d67432c023bccb0f35dbdb2df552739432e95d48a0f27b",
+  "build": 143,
+  "version": "1.0.143",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-143/hifz-web-143.zip",
+  "sha256": "9b0f84bf8f7a09bbf5879d6fe826bee5f2c5fa399f48dcf43f4dcb3b382eea06",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Carte des 60 ḥizb : correction interne.",
-  "date": "2026-12-28T19:01:28Z"
+  "notes": "Import d’une sauvegarde : si la liste des parties à réapprendre n’est pas la même que dans l’application, tu choisis laquelle garder, ou tu réunis les deux.",
+  "date": "2026-12-28T19:33:37Z"
 }
