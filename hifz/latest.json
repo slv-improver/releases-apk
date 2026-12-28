@@ -1,9 +1,9 @@
 {
-  "build": 141,
-  "version": "1.0.141",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-141/hifz-web-141.zip",
-  "sha256": "677ce8b144b9720f69d78e297d87ef8d6af9e4d8078e6e8ebefb6d11651fd4a0",
+  "build": 142,
+  "version": "1.0.142",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-142/hifz-web-142.zip",
+  "sha256": "5359f0942600bc7232d67432c023bccb0f35dbdb2df552739432e95d48a0f27b",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Statistiques › Mémorisation : carte des 60 ḥizb, à afficher en grand pour en faire un fond d’écran. Touche un ḥizb pour indiquer ce que tu avais déjà appris (ḥizb, sourate ou versets) : c’est en rouge, puis en vert une fois appris dans l’application.",
-  "date": "2026-12-28T18:51:54Z"
+  "notes": "Carte des 60 ḥizb : correction interne.",
+  "date": "2026-12-28T19:01:28Z"
 }
