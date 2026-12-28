@@ -1,9 +1,9 @@
 {
-  "build": 136,
-  "version": "1.0.136",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-136/hifz-web-136.zip",
-  "sha256": "55498f9f729dedcb26628760241757ddc08028f1a530abbba7dddeeafbf40c54",
-  "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-121/Hifz-al-Quran-121.apk",
-  "notes": "Moṣḥaf des erreurs : frise surélevée, page calée juste au-dessus (cadre à 3 px).",
-  "date": "2026-12-26T21:04:48Z"
+  "build": 137,
+  "version": "1.0.137",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-137/hifz-web-137.zip",
+  "sha256": "6367ccb607d7892bb2bef57ff71dc8fea032ed68d1176efd78c2aad98f32a6c1",
+  "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
+  "notes": "Rappel de révision après une mémorisation (notification). Moṣḥaf des erreurs : page stable au lâcher, numéro de page. Fin de révision libre : « Terminer » par défaut.",
+  "date": "2026-12-28T07:42:41Z"
 }
