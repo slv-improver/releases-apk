@@ -1,9 +1,9 @@
 {
-  "build": 138,
-  "version": "1.0.138",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-138/hifz-web-138.zip",
-  "sha256": "6aec9a236652f316b10f0796f57b34d93c625b6ad270684cae501f8719c9c701",
+  "build": 139,
+  "version": "1.0.139",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-139/hifz-web-139.zip",
+  "sha256": "48cf62af7dde3ba4c9190a282aeddb4a86dfb0357244df0ff18aaa0358ec2a7d",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Auto-test « Enchaînements » et carte « Début de verset » (Stats › Erreurs). Auto-test : bouton « Je ne sais pas », erreurs stockées sans effet sur les révisions. Aléatoire : éteint au départ de chaque séance.",
-  "date": "2026-12-28T12:54:12Z"
+  "notes": "Auto-test « Enchaînements » : quand la même fin de verset existe ailleurs, l’extrait est allongé jusqu’à lever le doute ; les versets semblables s’affichent avec la réponse.",
+  "date": "2026-12-28T13:13:39Z"
 }
