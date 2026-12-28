@@ -1,9 +1,9 @@
 {
-  "build": 137,
-  "version": "1.0.137",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-137/hifz-web-137.zip",
-  "sha256": "6367ccb607d7892bb2bef57ff71dc8fea032ed68d1176efd78c2aad98f32a6c1",
+  "build": 138,
+  "version": "1.0.138",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-138/hifz-web-138.zip",
+  "sha256": "6aec9a236652f316b10f0796f57b34d93c625b6ad270684cae501f8719c9c701",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Rappel de révision après une mémorisation (notification). Moṣḥaf des erreurs : page stable au lâcher, numéro de page. Fin de révision libre : « Terminer » par défaut.",
-  "date": "2026-12-28T07:42:41Z"
+  "notes": "Auto-test « Enchaînements » et carte « Début de verset » (Stats › Erreurs). Auto-test : bouton « Je ne sais pas », erreurs stockées sans effet sur les révisions. Aléatoire : éteint au départ de chaque séance.",
+  "date": "2026-12-28T12:54:12Z"
 }
