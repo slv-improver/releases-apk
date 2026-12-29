@@ -1,9 +1,9 @@
 {
-  "build": 145,
-  "version": "1.0.145",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-145/hifz-web-145.zip",
-  "sha256": "6f58c74dd7052c9761f7e6f7427eb8b677a94e05d9b2956fab3ee5db88ef3fa9",
+  "build": 146,
+  "version": "1.0.146",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-146/hifz-web-146.zip",
+  "sha256": "a0f65a102e59bf0e315f3ceff3665a9732a2c99d81e64db88027ce3b1257478f",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Statistiques › Erreurs : évolution de tes mots en erreur sur les 20 prochains jours, par couleur. Auto-test « Enchaînements » : textes plus clairs. Choix du passage à mémoriser : le fond orangé s’affiche bien quand les sujets sont désactivés.",
-  "date": "2026-12-29T21:15:25Z"
+  "notes": "Statistiques › Erreurs : le graphique des 20 prochains jours montre aussi, en pointillé, le nombre de mots en erreur si tu continues à ton rythme actuel.",
+  "date": "2026-12-29T21:57:02Z"
 }
