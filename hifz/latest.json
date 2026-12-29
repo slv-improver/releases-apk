@@ -1,9 +1,9 @@
 {
-  "build": 144,
-  "version": "1.0.144",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-144/hifz-web-144.zip",
-  "sha256": "8d60f39bdf33d912b8beb8aa7b1bda91e7de2a54a139689492f5937a7111ef72",
+  "build": 145,
+  "version": "1.0.145",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-145/hifz-web-145.zip",
+  "sha256": "6f58c74dd7052c9761f7e6f7427eb8b677a94e05d9b2956fab3ee5db88ef3fa9",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Rappel de révision : il se retrouve aussi sur l’accueil. Avant l’heure, il est tout en bas de la page ; l’heure passée, il se fixe en orange au-dessus du menu, jusqu’à ce que le passage soit révisé.",
-  "date": "2026-12-29T07:32:23Z"
+  "notes": "Statistiques › Erreurs : évolution de tes mots en erreur sur les 20 prochains jours, par couleur. Auto-test « Enchaînements » : textes plus clairs. Choix du passage à mémoriser : le fond orangé s’affiche bien quand les sujets sont désactivés.",
+  "date": "2026-12-29T21:15:25Z"
 }
