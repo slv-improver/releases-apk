@@ -1,9 +1,9 @@
 {
-  "build": 143,
-  "version": "1.0.143",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-143/hifz-web-143.zip",
-  "sha256": "9b0f84bf8f7a09bbf5879d6fe826bee5f2c5fa399f48dcf43f4dcb3b382eea06",
+  "build": 144,
+  "version": "1.0.144",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-144/hifz-web-144.zip",
+  "sha256": "8d60f39bdf33d912b8beb8aa7b1bda91e7de2a54a139689492f5937a7111ef72",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Import d’une sauvegarde : si la liste des parties à réapprendre n’est pas la même que dans l’application, tu choisis laquelle garder, ou tu réunis les deux.",
-  "date": "2026-12-28T19:33:37Z"
+  "notes": "Rappel de révision : il se retrouve aussi sur l’accueil. Avant l’heure, il est tout en bas de la page ; l’heure passée, il se fixe en orange au-dessus du menu, jusqu’à ce que le passage soit révisé.",
+  "date": "2026-12-29T07:32:23Z"
 }
