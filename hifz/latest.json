@@ -1,9 +1,9 @@
 {
-  "build": 146,
-  "version": "1.0.146",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-146/hifz-web-146.zip",
-  "sha256": "a0f65a102e59bf0e315f3ceff3665a9732a2c99d81e64db88027ce3b1257478f",
+  "build": 147,
+  "version": "1.0.147",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-147/hifz-web-147.zip",
+  "sha256": "d929ba10b8954d6138f561e2c7330216c07d380afee95183a109ebc275bb6090",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-137/Hifz-al-Quran-137.apk",
-  "notes": "Statistiques › Erreurs : le graphique des 20 prochains jours montre aussi, en pointillé, le nombre de mots en erreur si tu continues à ton rythme actuel.",
-  "date": "2026-12-29T21:57:02Z"
+  "notes": "Révision quotidienne : après le nombre de récitations choisi (5, 7, 10, 20…), le verset suit toujours son passage. S’il n’est pas bien su, ses mots rouges passent « à revoir » : un extrait chaque jour au lieu du verset entier. Statistiques › Erreurs : nombres sur l’axe du graphique des 20 prochains jours.",
+  "date": "2026-12-30T15:08:34Z"
 }
