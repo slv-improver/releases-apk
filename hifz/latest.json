@@ -1,9 +1,9 @@
 {
-  "build": 150,
-  "version": "1.0.150",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-150/hifz-web-150.zip",
-  "sha256": "d274b6a8dd8eeb922d87c09bedc56ea8888334b9bafa0a91a9554287ecd5dd0d",
+  "build": 151,
+  "version": "1.0.151",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-151/hifz-web-151.zip",
+  "sha256": "6eac90de0b10e0d759e814f98a89b7b4c50f92950fa9e2ee70232d391e44bde5",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-148/Hifz-al-Quran-148.apk",
-  "notes": "Les boutons du bas répondent plus vite : quand tu tournes la page, quand tu reviens avec la flèche et quand tu changes l’affichage (mot, phrase, verset).",
-  "date": "2026-12-31T17:04:39Z"
+  "notes": "Le retour ramène maintenant à l’écran d’avant, partout dans l’appli, au lieu de l’accueil : par exemple de la page du moṣḥaf à l’auto-test, sur la même question. Ouvrir une page pendant une récitation n’y met plus fin.",
+  "date": "2026-12-31T17:35:16Z"
 }
