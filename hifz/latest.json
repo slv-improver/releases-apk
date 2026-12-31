@@ -1,9 +1,9 @@
 {
-  "build": 149,
-  "version": "1.0.149",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-149/hifz-web-149.zip",
-  "sha256": "a31989aee38ce94216f00a761b20e2c2290f1e767dbbdc5ea3fc8347011dd580",
+  "build": 150,
+  "version": "1.0.150",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-150/hifz-web-150.zip",
+  "sha256": "d274b6a8dd8eeb922d87c09bedc56ea8888334b9bafa0a91a9554287ecd5dd0d",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-148/Hifz-al-Quran-148.apk",
-  "notes": "Nouveau : suivi de lecture du Coran, sur l’accueil. Choisis un nombre de pages par jour ou une date de fin, touche le dernier verset lu, et l’appli garde ta place ; rappel quotidien possible. Les parties que tu connais par cœur sont cachées : les lire ou les réciter de tête. L’accueil signale aussi les nouvelles versions de l’appli Android. L’appui long ne sélectionne plus de texte.",
-  "date": "2026-12-31T13:42:05Z"
+  "notes": "Les boutons du bas répondent plus vite : quand tu tournes la page, quand tu reviens avec la flèche et quand tu changes l’affichage (mot, phrase, verset).",
+  "date": "2026-12-31T17:04:39Z"
 }
