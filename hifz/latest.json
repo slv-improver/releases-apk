@@ -1,9 +1,9 @@
 {
-  "build": 152,
-  "version": "1.0.152",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-152/hifz-web-152.zip",
-  "sha256": "b3724b1d4496c9ca8005bffb7fc6f4b2977229fa3061dab6f0b9bf8c869ee380",
+  "build": 153,
+  "version": "1.0.153",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-153/hifz-web-153.zip",
+  "sha256": "4465cecabea17564b09430a025458d1149d604cf92a8bf5baecece547c081351",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-148/Hifz-al-Quran-148.apk",
-  "notes": "Accueil : les 7 aḥzāb remplacent la carte de mémoire, avec une pastille par sourate et son nombre de versets en erreur ; les prochains passages sont dans Statistiques › Révision. Mémorisation : la dernière étape est un test, mot à mot ; un mot mal récité empêche de valider le passage. Fiche d’un passage : numéros de verset et passage mieux visible. Erreurs des 20 prochains jours : le titre donne l’estimation à ton rythme actuel.",
-  "date": "2027-01-01T08:44:40Z"
+  "notes": "Une erreur grave sur un mot jaune le fait maintenant passer en violet (« à revoir »), comme en orange ; la règle vaut aussi pour les récitations passées, donc quelques mots peuvent réapparaître en erreur. Lecture du Coran : le dernier verset de l’objectif du jour est marqué aussi quand tu récites de tête.",
+  "date": "2027-01-01T19:39:44Z"
 }
