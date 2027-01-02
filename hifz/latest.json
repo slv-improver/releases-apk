@@ -1,9 +1,9 @@
 {
-  "build": 153,
-  "version": "1.0.153",
-  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-153/hifz-web-153.zip",
-  "sha256": "4465cecabea17564b09430a025458d1149d604cf92a8bf5baecece547c081351",
+  "build": 154,
+  "version": "1.0.154",
+  "url": "https://github.com/slv-improver/releases-apk/releases/download/hifz-web-154/hifz-web-154.zip",
+  "sha256": "36bdc320f80cfb65c8e341121e0ed961fd77a226f33b1ff1eb2341b52775078a",
   "apk": "https://github.com/slv-improver/releases-apk/releases/download/hifz-apk-148/Hifz-al-Quran-148.apk",
-  "notes": "Une erreur grave sur un mot jaune le fait maintenant passer en violet (« à revoir »), comme en orange ; la règle vaut aussi pour les récitations passées, donc quelques mots peuvent réapparaître en erreur. Lecture du Coran : le dernier verset de l’objectif du jour est marqué aussi quand tu récites de tête.",
-  "date": "2027-01-01T19:39:44Z"
+  "notes": "Lecture du Coran : touche la carte de l’accueil pour voir tes statistiques, avec les mots lus chaque jour et leur équivalent en ḥizb et en pages. La carte affiche aussi les mots lus aujourd’hui.",
+  "date": "2027-01-02T01:02:49Z"
 }
